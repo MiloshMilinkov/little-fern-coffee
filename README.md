@@ -5,7 +5,9 @@
 
 A showcase website for a made-up neighborhood coffee bar, built to show local businesses what their site could look like.
 
-**Live:** https://little-fern-coffee.milos300399.workers.dev
+**[View the live demo](https://little-fern-coffee.milos300399.workers.dev)**
+
+[![Little Fern’s café homepage with its illustrated coffee cup, opening hours and menu link](docs/screenshot.jpg)](https://little-fern-coffee.milos300399.workers.dev)
 
 ## What's on the page
 
