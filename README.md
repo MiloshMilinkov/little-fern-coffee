@@ -22,14 +22,14 @@ Plain HTML, CSS and a small script, with no build step. Hosted as static assets 
 
 ```bash
 npm install
-npm run dev      # http://127.0.0.1:8790
+npm run dev
 ```
+
+Open `http://127.0.0.1:8790` in your browser.
 
 ## Deploy
 
-```bash
-npm run deploy   # wrangler deploy, needs `wrangler login`
-```
+Sign in with `wrangler login`, then run `npm run deploy` to publish through Cloudflare Workers.
 
 ## How it was built
 
